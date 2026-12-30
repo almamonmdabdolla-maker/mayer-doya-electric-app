@@ -1,1 +1,0 @@
-# mayer-doya-electric-app
